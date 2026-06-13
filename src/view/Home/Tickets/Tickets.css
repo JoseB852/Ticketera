@@ -1,0 +1,113 @@
+.content-tickets {
+  padding: 20px;
+  background: #f6f7fb;
+}
+
+/* HEADER */
+.kanban-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.btn-create {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-create:hover {
+  background: #3730a3;
+}
+
+/* BOARD */
+.kanban-board {
+  display: flex;
+  gap: 15px;
+}
+
+/* COLUMN */
+.kanban-column {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 70vh;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.count {
+  background: #e5e7eb;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+/* TICKET */
+.ticket {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: grab;
+  transition: 0.2s;
+  border-left: 5px solid transparent;
+}
+
+.ticket:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* STATUS COLORS */
+.ticket.todo { border-color: #ef4444; }
+.ticket.in-progress { border-color: #3b82f6; }
+.ticket.in-review { border-color: #f59e0b; }
+.ticket.done { border-color: #22c55e; }
+
+/* DOT */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.todo { background: #ef4444; }
+.dot.in-progress { background: #3b82f6; }
+.dot.in-review { background: #f59e0b; }
+.dot.done { background: #22c55e; }
+
+/* TOP */
+.ticket-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.type {
+  font-size: 12px;
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.priority {
+  font-size: 12px;
+}

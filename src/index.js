@@ -3,12 +3,13 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import { TicketsProvider } from './context/TicketsContext';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
+  <TicketsProvider>
     <App />
-  </React.StrictMode>
+  </TicketsProvider>
 );
 
 // If you want to start measuring performance in your app, pass a function
